@@ -16,7 +16,7 @@ sudo apt install ./jmp.deb
 
 **Delete the installation package.**
 ```bash
-rm jmp.deb`
+rm jmp.deb
 ``` 
 
 ### Other Options

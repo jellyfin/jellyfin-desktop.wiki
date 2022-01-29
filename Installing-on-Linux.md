@@ -20,7 +20,7 @@ rm jmp.deb
 ``` 
 
 ### Other Options
- - (Flatpak)[https://flathub.org/apps/details/com.github.iwalton3.jellyfin-media-player] - Works on all distributions 
+ - (Flatpak)[https://flathub.org/apps/details/com.github.iwalton3.jellyfin-media-player) - Works on all distributions 
  - [Arch Linux AUR](https://aur.archlinux.org/packages/jellyfin-media-player/) (Community Maintained)
  - [OpenSUSE](https://build.opensuse.org/package/show/home:playablepliable/jellyfin-media-player) (Community Maintained)
  - [Gentoo](https://packages.gentoo.org/packages/media-video/jellyfin-media-player) (Community Maintained)
